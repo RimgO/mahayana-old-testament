@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大乗仏教と旧約聖書 くらべて学ぶ入門</title>
+<meta name="claude:search" content="大乗仏教と旧約聖書を初学者向けに解説し、共通点と相違点を図で比べる日本語の学習ページ。ベン図、並行年表、五戒と十戒の対応図、絞り込みできる比較表に加え、ベン図の20項目ごとに文献の図解、原典の抜粋と読み方、考える問いを並べた学習カードを縦に読み進める。宗教入門、比較宗教、教養の図解ノート。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 設計: 左=大乗(緑青)、右=旧約(山吹)、重なり=墨。1カラムの読み物に図を4枚はさむ */
+:root{--bg:#f3f5f6;--surface:#ffffff;--ink:#1c2530;--muted:#5b6672;--line:#d5dbe0;
+--bud:#1f7a6f;--bud-soft:#dcefec;--ot:#a36a08;--ot-soft:#f6ead0;--both:#4a4f7a;--both-soft:#e4e5f1;
+--display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12171c;--surface:#1b222a;--ink:#e8ecef;--muted:#9aa5b0;--line:#323c47;--bud:#5cc4b6;--bud-soft:#17332f;--ot:#e0aa48;--ot-soft:#3a2d12;--both:#a9aee0;--both-soft:#2a2c47}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12171c;--surface:#1b222a;--ink:#e8ecef;--muted:#9aa5b0;--line:#323c47;--bud:#5cc4b6;--bud-soft:#17332f;--ot:#e0aa48;--ot-soft:#3a2d12;--both:#a9aee0;--both-soft:#2a2c47}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85}
+main{max-width:980px;margin:0 auto;padding:0 20px 80px}
+h1,h2,h3{font-family:var(--display);line-height:1.4;text-wrap:balance;margin:0}
+h2{font-size:1.6rem;margin-bottom:8px}
+section{padding-top:56px}
+p{margin:0 0 12px}
+.lead{color:var(--muted);max-width:40em}
+.scroll{overflow-x:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--both);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header{padding:48px 0 0}
+.eyebrow{font-size:.85rem;color:var(--muted);letter-spacing:.12em}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);margin:6px 0 14px}
+h1 .b{color:var(--bud)}h1 .o{color:var(--ot)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.toc a{display:block;padding:4px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.9rem;background:var(--surface)}
+.toc a:hover{border-color:var(--both)}
+</style>
+<header>
+  <div class="eyebrow">比較宗教の入門ノート</div>
+  <h1><span class="b">大乗仏教</span>と<span class="o">旧約聖書</span><br>くらべて学ぶ入門</h1>
+  <p class="lead">東アジアの文化を形づくった大乗仏教と、ユダヤ教・キリスト教の土台である旧約聖書。まずそれぞれを3ステップでつかみ、そのあと図で並べて、似ているところと違うところを確かめます。</p>
+  <ul class="toc">
+    <li><a href="#daijo">1 大乗仏教とは</a></li>
+    <li><a href="#kyuyaku">2 旧約聖書とは</a></li>
+    <li><a href="#venn">3 重なりの図</a></li>
+    <li><a href="#nenpyo">4 並行年表</a></li>
+    <li><a href="#kai">5 五戒と十戒</a></li>
+    <li><a href="#hikaku">6 比較表</a></li>
+    <li><a href="#fukabori">7 深く学ぶステップ</a></li>
+  </ul>
+</header>
+
+<style>
+.one{border-left:5px solid var(--c);background:var(--soft);padding:14px 18px;border-radius:0 8px 8px 0;margin:16px 0 22px;font-family:var(--display);font-size:1.15rem;line-height:1.7}
+.bud{--c:var(--bud);--soft:var(--bud-soft)}.ot{--c:var(--ot);--soft:var(--ot-soft)}
+.bud h2,.ot h2{color:var(--c)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:8px;padding:16px 18px}
+.step .n{font-size:.8rem;color:var(--c);font-weight:700;letter-spacing:.08em}
+.step h3{font-size:1.1rem;margin:2px 0 8px}
+.step p,.step li{font-size:.95rem;line-height:1.75}
+.step ul{margin:0;padding-left:1.1em}
+.kw{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:16px}
+.kw div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.92rem;line-height:1.65}
+.kw b{display:block;font-family:var(--display);font-size:1.05rem;color:var(--c)}
+.kw small{color:var(--muted)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+
+<section id="daijo" class="bud">
+  <h2>1 大乗仏教とは</h2>
+  <div class="one">ひとことで言うと:「自分ひとりが悟るのではなく、みんなと一緒に救われよう」と考える仏教の大きな流れ。</div>
+  <div class="steps">
+    <div class="step"><div class="n">ステップ1</div><h3>どこから来たか</h3>
+      <p>仏教は紀元前5世紀ごろ、インドで釈迦(ブッダ)が開きました。その数百年後の紀元前後に、インドで新しい運動として大乗仏教が現れます。「大乗」は大きな乗り物の意味で、多くの人を悟りの岸へ運ぶというたとえです。</p></div>
+    <div class="step"><div class="n">ステップ2</div><h3>何を大切にするか</h3>
+      <p>理想の人は<b>菩薩</b>。自分の悟りを求めながら、他の人を助けることを先にする人です。すべてのものは支え合って成り立ち、固定した実体はない(<b>空</b>)と見て、そこから執着を手放し、<b>慈悲</b>を実践します。</p></div>
+    <div class="step"><div class="n">ステップ3</div><h3>どう広がったか</h3>
+      <p>シルクロードを通って中国、朝鮮半島、日本、そしてチベットへ。日本の浄土宗・浄土真宗・禅宗・日蓮宗・天台宗・真言宗はどれも大乗仏教です。代表的な経典は般若経、法華経、華厳経、浄土三部経など。</p></div>
+  </div>
+  <div class="kw">
+    <div><b>菩薩 <small>ぼさつ</small></b>悟りをめざしつつ人を救う人。観音や地蔵もそう呼ばれる</div>
+    <div><b>空 <small>くう</small></b>ものごとに変わらない実体はない、という見方。龍樹(2〜3世紀ごろ)が理論化</div>
+    <div><b>縁起 <small>えんぎ</small></b>すべては原因と条件がそろって生じる、という考え</div>
+    <div><b>慈悲 <small>じひ</small></b>楽を与え、苦を取り除きたいと願う心</div>
+    <div><b>六波羅蜜 <small>ろくはらみつ</small></b>布施・持戒・忍辱・精進・禅定・智慧の6つの実践</div>
+    <div><b>仏性 <small>ぶっしょう</small></b>だれもが仏になれる可能性をもつ、という考え</div>
+  </div>
+</section>
+
+<section id="kyuyaku" class="ot">
+  <h2>2 旧約聖書とは</h2>
+  <div class="one">ひとことで言うと:唯一の神とイスラエルの民が結んだ「約束(契約)」の歩みを記した、書物の集まり。</div>
+  <div class="steps">
+    <div class="step"><div class="n">ステップ1</div><h3>どんな本か</h3>
+      <p>1冊の本ではなく、およそ千年をかけて書かれ、まとめられた書物集です。主にヘブライ語で書かれました。ユダヤ教の聖典であり、キリスト教では聖書の前半にあたります。「旧約」はキリスト教側の呼び名で、ユダヤ教では「タナハ」と呼びます。</p></div>
+    <div class="step"><div class="n">ステップ2</div><h3>何が書かれているか</h3>
+      <ul>
+        <li><b>律法</b>(創世記〜申命記):天地創造、アブラハム、出エジプト、十戒</li>
+        <li><b>歴史と預言</b>:ダビデ王国、国の滅亡、預言者の警告と希望</li>
+        <li><b>詩と知恵</b>:詩編、箴言、ヨブ記、コヘレトの言葉</li>
+      </ul></div>
+    <div class="step"><div class="n">ステップ3</div><h3>何を大切にするか</h3>
+      <p>神はただひとりで、世界を創った方。その神が民を選び、<b>契約</b>を結びます。民は<b>律法</b>を守って応え、背いたときは<b>預言者</b>が立ち返りを呼びかけます。正義と、弱い立場の人への配慮がくり返し求められます。</p></div>
+  </div>
+  <div class="kw">
+    <div><b>唯一神</b>神はひとりだけ。名はヘブライ語の4文字(YHWH)で記される</div>
+    <div><b>契約 <small>けいやく</small></b>神と民の約束。「旧約」「新約」の「約」はこの意味</div>
+    <div><b>律法 <small>トーラー</small></b>神が与えた教えと掟。最初の5書を指すこともある</div>
+    <div><b>預言者</b>未来を当てる人ではなく、神の言葉を「預かって」伝える人</div>
+    <div><b>メシア</b>「油を注がれた者」。のちに救い主への期待を表す言葉になる</div>
+    <div><b>巻数</b>プロテスタントは39巻、カトリックは46巻。ユダヤ教は同じ内容を24書と数える</div>
+  </div>
+</section>
+
+<style>
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig text{font-family:var(--body);fill:var(--ink)}
+.venn{min-width:680px}
+.venn .cb{fill:var(--bud);fill-opacity:.13;stroke:var(--bud);stroke-width:2}
+.venn .co{fill:var(--ot);fill-opacity:.13;stroke:var(--ot);stroke-width:2}
+.venn .t{font-family:var(--display);font-size:22px;font-weight:700}
+.venn .tb{fill:var(--bud)}.venn .to{fill:var(--ot)}.venn .tm{fill:var(--both);font-size:15px}
+.venn .i{font-size:14px}.venn .m{font-size:13px;font-weight:700;fill:var(--both)}
+.cap{font-size:.85rem;color:var(--muted);margin:10px 2px 0}
+</style>
+<section id="venn">
+  <h2>3 重なりの図</h2>
+  <p class="lead">左の円が大乗仏教だけの特徴、右の円が旧約聖書だけの特徴、まん中の重なりが共通点です。</p>
+  <div class="fig"><div class="scroll">
+  <svg class="venn" viewBox="0 0 900 480" role="img" aria-label="大乗仏教と旧約聖書の共通点と相違点を示すベン図">
+    <circle class="cb" cx="340" cy="260" r="210"/>
+    <circle class="co" cx="560" cy="260" r="210"/>
+    <text class="t tb" x="250" y="32" text-anchor="middle">大乗仏教</text>
+    <text class="t to" x="650" y="32" text-anchor="middle">旧約聖書</text>
+    <text class="t tm" x="450" y="150" text-anchor="middle">共通点</text>
+    <g class="i" text-anchor="middle">
+      <text x="238" y="170">創造神を立てない</text>
+      <text x="238" y="200">輪廻と縁起の世界観</text>
+      <text x="238" y="230">問題は「苦」と無明</text>
+      <text x="238" y="260">めざすのは悟り</text>
+      <text x="238" y="290">菩薩・空・慈悲</text>
+      <text x="238" y="320">経典は増えつづけた</text>
+      <text x="238" y="350">民族を問わず広がる</text>
+      <text x="662" y="170">唯一の神が世界を創造</text>
+      <text x="662" y="200">始まりのある直線の歴史</text>
+      <text x="662" y="230">問題は「罪」と契約違反</text>
+      <text x="662" y="260">神との契約に生きる</text>
+      <text x="662" y="290">律法・預言者・メシア</text>
+      <text x="662" y="320">正典の範囲が定まる</text>
+      <text x="662" y="350">イスラエルの民が軸</text>
+    </g>
+    <g class="m" text-anchor="middle">
+      <text x="450" y="190">長い年月で編まれた</text>
+      <text x="450" y="220">口伝えから文字へ</text>
+      <text x="450" y="250">殺すな・盗むな・偽るな</text>
+      <text x="450" y="280">弱い立場の人をいたわる</text>
+      <text x="450" y="310">物語とたとえで語る</text>
+      <text x="450" y="340">苦しみの意味を問う</text>
+    </g>
+  </svg></div>
+  <p class="cap">いちばん大きな違いは出発点です。大乗仏教は「苦しみからどう自由になるか」から、旧約聖書は「神と人がどう関係を結ぶか」から話が始まります。図の20項目それぞれの学び方は<a href="#fukabori">7 深く学ぶステップ</a>にまとめています。</p></div>
+</section>
+
+<style>
+.tl{min-width:900px}
+.tl .ax{stroke:var(--ink);stroke-width:1.5}
+.tl .tk{stroke:var(--muted);stroke-width:1}
+.tl .yr{font-size:11px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.tl .nm{font-size:12px;font-weight:700}
+.tl .lo{stroke:var(--ot);stroke-width:1.2}.tl .lb{stroke:var(--bud);stroke-width:1.2}
+.tl .do{fill:var(--ot)}.tl .db{fill:var(--bud)}
+.tl .row{font-family:var(--display);font-size:14px;font-weight:700}
+</style>
+<section id="nenpyo">
+  <h2>4 並行年表</h2>
+  <p class="lead">同じ時間軸に並べると、旧約聖書の主な出来事が先に進み、大乗仏教はそのあとに現れることがわかります。直接の交流はほとんどなく、別々の場所で育ちました。</p>
+  <div class="fig"><div class="scroll">
+  <svg class="tl" viewBox="0 0 1000 270" role="img" aria-label="紀元前1000年から紀元600年までの旧約聖書と仏教の並行年表">
+    <text class="row" x="8" y="20" style="fill:var(--ot)">旧約聖書の世界</text>
+    <text class="row" x="8" y="262" style="fill:var(--bud)">仏教の世界</text>
+    <line class="ax" x1="40" y1="130" x2="970" y2="130"/>
+    <g class="tk"><line x1="91" y1="125" x2="91" y2="135"/><line x1="347" y1="125" x2="347" y2="135"/><line x1="602" y1="125" x2="602" y2="135"/><line x1="858" y1="125" x2="858" y2="135"/></g>
+    <g text-anchor="middle">
+      <!-- 旧約 -->
+      <line class="lo" x1="91" y1="130" x2="91" y2="104"/><circle class="do" cx="91" cy="130" r="4"/>
+      <text class="nm" x="91" y="86">ダビデ王国</text><text class="yr" x="91" y="100">前1000ごろ</text>
+      <line class="lo" x1="131" y1="130" x2="131" y2="66"/><circle class="do" cx="131" cy="130" r="4"/>
+      <text class="nm" x="131" y="48">王国の分裂</text><text class="yr" x="131" y="62">前930ごろ</text>
+      <line class="lo" x1="233" y1="130" x2="233" y2="104"/><circle class="do" cx="233" cy="130" r="4"/>
+      <text class="nm" x="233" y="86">北王国の滅亡</text><text class="yr" x="233" y="100">前722</text>
+      <line class="lo" x1="303" y1="130" x2="303" y2="66"/><circle class="do" cx="303" cy="130" r="4"/>
+      <text class="nm" x="296" y="48">バビロン捕囚</text><text class="yr" x="296" y="62">前586</text>
+      <line class="lo" x1="327" y1="130" x2="327" y2="104"/><circle class="do" cx="327" cy="130" r="4"/>
+      <text class="nm" x="352" y="86">帰還と再建</text><text class="yr" x="352" y="100">前538〜</text>
+      <line class="lo" x1="474" y1="130" x2="474" y2="104"/><circle class="do" cx="474" cy="130" r="4"/>
+      <text class="nm" x="474" y="86">ギリシア語訳</text><text class="yr" x="474" y="100">前3世紀ごろ〜</text>
+      <!-- 仏教 -->
+      <line class="lb" x1="372" y1="130" x2="372" y2="156"/><circle class="db" cx="372" cy="130" r="4"/>
+      <text class="nm" x="372" y="170">釈迦の活動</text><text class="yr" x="372" y="184">前5世紀ごろ</text>
+      <line class="lb" x1="469" y1="130" x2="469" y2="196"/><circle class="db" cx="469" cy="130" r="4"/>
+      <text class="nm" x="469" y="210">アショーカ王の保護</text><text class="yr" x="469" y="224">前3世紀</text>
+      <line class="lb" x1="602" y1="130" x2="602" y2="156"/><circle class="db" cx="602" cy="130" r="5"/>
+      <text class="nm" x="596" y="170">大乗仏教の興り</text><text class="yr" x="596" y="184">紀元前後</text>
+      <line class="lb" x1="633" y1="130" x2="633" y2="196"/><circle class="db" cx="633" cy="130" r="4"/>
+      <text class="nm" x="640" y="210">中国へ伝わる</text><text class="yr" x="640" y="224">1世紀ごろ</text>
+      <line class="lb" x1="716" y1="130" x2="716" y2="156"/><circle class="db" cx="716" cy="130" r="4"/>
+      <text class="nm" x="716" y="170">龍樹が空を説く</text><text class="yr" x="716" y="184">2〜3世紀ごろ</text>
+      <line class="lb" x1="877" y1="130" x2="877" y2="156"/><circle class="db" cx="877" cy="130" r="4"/>
+      <text class="nm" x="877" y="170">日本へ伝わる</text><text class="yr" x="877" y="184">6世紀半ば</text>
+      <!-- 目盛り -->
+      <text class="yr" x="91" y="149">前1000</text><text class="yr" x="347" y="121">前500</text><text class="yr" x="602" y="121">紀元</text><text class="yr" x="858" y="121">500</text>
+    </g>
+  </svg></div>
+  <p class="cap">年代は研究者のあいだで説が分かれるものが多く、おおよその目安です。釈迦の生没年や旧約各書の成立時期には幅があります。</p></div>
+</section>
+
+<style>
+.map{display:grid;gap:8px;margin-top:6px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center}
+.pair>div{padding:8px 12px;border-radius:8px;font-size:.93rem;line-height:1.5}
+.pair .l{background:var(--bud-soft);border:1px solid var(--bud)}
+.pair .r{background:var(--ot-soft);border:1px solid var(--ot)}
+.pair .mid{padding:0;text-align:center;font-size:.75rem;color:var(--both);font-weight:700;background:linear-gradient(var(--both),var(--both)) center/100% 2px no-repeat}
+.pair .mid span{background:var(--surface);padding:0 4px}
+.pair .none{background:none;border:1px dashed var(--line);color:var(--muted)}
+.pair .gap{background:none}
+.maphead{font-family:var(--display);font-weight:700}
+.maphead .l,.maphead .r{background:none;border:none;padding-bottom:0}
+.maphead .l{color:var(--bud)}.maphead .r{color:var(--ot)}
+.pair small{color:var(--muted)}
+</style>
+<section id="kai">
+  <h2>5 五戒と十戒</h2>
+  <p class="lead">暮らしのルールを並べると、人に対する戒めはよく重なります。違いは、十戒が「神との関係」から始まる点です。</p>
+  <div class="fig"><div class="map">
+    <div class="pair maphead"><div class="l">五戒 <small>仏教徒の基本の戒め</small></div><div class="gap"></div><div class="r">十戒 <small>出エジプト記20章</small></div></div>
+    <div class="pair"><div class="l">不殺生 <small>生きものを殺さない</small></div><div class="mid"><span>重なる</span></div><div class="r">殺してはならない</div></div>
+    <div class="pair"><div class="l">不偸盗 <small>盗まない</small></div><div class="mid"><span>重なる</span></div><div class="r">盗んではならない</div></div>
+    <div class="pair"><div class="l">不邪淫 <small>みだらな関係をもたない</small></div><div class="mid"><span>重なる</span></div><div class="r">姦淫してはならない</div></div>
+    <div class="pair"><div class="l">不妄語 <small>うそをつかない</small></div><div class="mid"><span>重なる</span></div><div class="r">偽りの証言をしてはならない</div></div>
+    <div class="pair"><div class="l">不飲酒 <small>酒を飲まない</small></div><div class="gap"></div><div class="none">対応する戒めなし</div></div>
+    <div class="pair"><div class="none">対応する戒めなし</div><div class="gap"></div><div class="r">ほかの神を拝まない/像を造らない/神の名をみだりに唱えない/安息日を守る</div></div>
+    <div class="pair"><div class="none">対応する戒めなし <small>ただし父母の恩やむさぼりを戒める教えは仏教にもある</small></div><div class="gap"></div><div class="r">父母を敬う/隣人のものを欲しがらない</div></div>
+  </div>
+  <p class="cap">十戒の区切り方は教派によって少し異なります。殺生の範囲も違い、五戒は動物を含むすべての生きものを対象にします。</p></div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.filters button{font:inherit;font-size:.9rem;padding:5px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:.93rem;line-height:1.65}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+thead th{font-family:var(--display);font-size:1rem;border-bottom:2px solid var(--ink)}
+thead .hb{color:var(--bud)}thead .ho{color:var(--ot)}
+tbody th{font-weight:700;white-space:nowrap}
+.pill{display:inline-block;white-space:nowrap;font-size:.78rem;font-weight:700;padding:1px 10px;border-radius:999px;border:1.5px solid}
+.p-near{color:var(--both);background:var(--both-soft);border-color:var(--both)}
+.p-part{color:var(--ink);border-color:var(--muted);border-style:dashed}
+.p-diff{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.note{margin-top:22px;border:1px solid var(--line);border-left:5px solid var(--both);background:var(--surface);border-radius:0 8px 8px 0;padding:14px 18px;font-size:.95rem}
+.note h3{font-size:1.05rem;margin-bottom:6px}
+footer{margin-top:48px;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+</style>
+<section id="hikaku">
+  <h2>6 比較表</h2>
+  <p class="lead">11の観点で並べました。右端の印は、近い・一部重なる・違うの3段階です。ボタンで絞り込めます。</p>
+  <div class="filters" role="group" aria-label="比較表の絞り込み">
+    <button type="button" id="f-all" data-f="all" aria-pressed="true">すべて</button>
+    <button type="button" id="f-near" data-f="near" aria-pressed="false">近い</button>
+    <button type="button" id="f-part" data-f="part" aria-pressed="false">一部重なる</button>
+    <button type="button" id="f-diff" data-f="diff" aria-pressed="false">違う</button>
+  </div>
+  <div class="fig"><div class="scroll">
+  <table id="cmp">
+    <thead><tr><th>観点</th><th class="hb">大乗仏教</th><th class="ho">旧約聖書</th><th>関係</th></tr></thead>
+    <tbody>
+      <tr data-r="diff"><th>よりどころ</th><td>仏が悟った真理(法)。世界を創った神は立てない</td><td>唯一の神。世界の創造主で、歴史に働きかける</td><td><span class="pill p-diff">違う</span></td></tr>
+      <tr data-r="diff"><th>世界のはじまり</th><td>はじまりを問題にしない。すべては原因と条件から生じる(縁起)</td><td>神が天地を創造した(創世記1章)</td><td><span class="pill p-diff">違う</span></td></tr>
+      <tr data-r="diff"><th>時間のイメージ</th><td>生まれ変わりをくり返す円(輪廻)</td><td>創造から完成へ進む1本の線</td><td><span class="pill p-diff">違う</span></td></tr>
+      <tr data-r="diff"><th>人間の困りごと</th><td>苦しみ。原因は無明と執着(煩悩)</td><td>罪。神との約束に背き、関係がこわれること</td><td><span class="pill p-diff">違う</span></td></tr>
+      <tr data-r="diff"><th>めざす姿</th><td>悟りを開いて仏になる。それも皆と一緒に</td><td>神との契約に誠実に生き、正義と平和(シャローム)を実現する</td><td><span class="pill p-diff">違う</span></td></tr>
+      <tr data-r="part"><th>導き手</th><td>仏と菩薩(観音、地蔵、阿弥陀仏など)</td><td>モーセや預言者たち。のちに救い主(メシア)への期待</td><td><span class="pill p-part">一部重なる</span></td></tr>
+      <tr data-r="part"><th>聖典の形</th><td>数百年にわたり作られた膨大な経典群。範囲はゆるやか</td><td>約千年かけて編まれた書物集。範囲(正典)が定まっている</td><td><span class="pill p-part">一部重なる</span></td></tr>
+      <tr data-r="part"><th>日々の実践</th><td>六波羅蜜、坐禅、念仏、読経</td><td>律法を守る、祈り、安息日、祭り</td><td><span class="pill p-part">一部重なる</span></td></tr>
+      <tr data-r="near"><th>暮らしの戒め</th><td>五戒:殺さない、盗まない、うそをつかない など</td><td>十戒:殺すな、盗むな、偽証するな など</td><td><span class="pill p-near">近い</span></td></tr>
+      <tr data-r="near"><th>他者への姿勢</th><td>慈悲。すべての生きものの苦を除きたいと願う</td><td>隣人を自分のように愛せ(レビ記19章)。寄留者・孤児・寡婦を守れ</td><td><span class="pill p-near">近い</span></td></tr>
+      <tr data-r="diff"><th>死後</th><td>輪廻する、または浄土に生まれる。最後は悟りへ</td><td>記述は少ない。死者の国(シェオル)が語られ、後期に復活の考えが現れる</td><td><span class="pill p-diff">違う</span></td></tr>
+    </tbody>
+  </table></div></div>
+
+  <div class="note">
+    <h3>つまずきやすい点:2つの「空」</h3>
+    <p>旧約聖書の「コヘレトの言葉」には「空の空、一切は空」という有名な一節があり、仏教の「空」や「諸行無常」とよく比べられます。人生のはかなさを見つめる点は似ています。ただし言葉の中身は別です。コヘレトの「空」はヘブライ語のヘベル(息、すぐ消えるもの)、大乗仏教の「空」はサンスクリット語のシューニャター(固定した実体がないこと)。同じ漢字に訳されただけ、と覚えておくと混乱しません。</p>
+  </div>
+
+</section>
+
+<style>
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0 8px;counter-reset:rd}
+.road div{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);padding:12px 14px;font-size:.9rem;line-height:1.6}
+.road div+div{border-left:none}
+.road b{display:block;font-family:var(--display);font-size:1.02rem}
+.road b::before{counter-increment:rd;content:counter(rd);display:inline-grid;place-items:center;width:1.5em;height:1.5em;margin-right:6px;border-radius:50%;background:var(--c);color:var(--surface);font-family:var(--body);font-size:.8rem}
+.trn{font-size:.86rem;color:var(--muted);border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin-top:14px}
+.grp{display:flex;align-items:center;gap:12px;margin:38px 0 12px}
+.grp svg{width:64px;height:40px;flex:none}
+.grp h3{font-size:1.25rem;color:var(--c)}
+.grp p{margin:0;font-size:.88rem;color:var(--muted)}
+.g-b{--c:var(--bud);--soft:var(--bud-soft)}.g-m{--c:var(--both);--soft:var(--both-soft)}.g-o{--c:var(--ot);--soft:var(--ot-soft)}
+.cards{display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px}
+.card h4{grid-column:1/-1;margin:0;font-family:var(--display);font-size:1.2rem;line-height:1.4}
+.card .t{grid-column:1/-1;background:var(--soft);border-radius:8px;padding:10px 14px;font-size:.93rem}
+.lb{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.1em;color:var(--surface);background:var(--c);border-radius:4px;padding:0 8px;margin-bottom:6px}
+.card p{font-size:.9rem;line-height:1.7;margin:0 0 8px}
+.dg{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.82rem;line-height:1.5;display:grid;gap:8px}
+.dg h5{margin:0;font-size:.8rem;color:var(--c);font-family:var(--body)}
+.fl{display:flex;flex-wrap:wrap;gap:6px 20px}
+.fl span{position:relative;background:var(--soft);border:1px solid var(--c);border-radius:6px;padding:3px 8px}
+.fl span:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:var(--c);font-weight:700}
+.fl small,.two small{display:block;color:var(--muted);font-size:.74rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two>div{background:var(--soft);border-radius:6px;padding:6px 9px}
+.two b{display:block;color:var(--c)}
+.two .xb b{color:var(--bud)}.two .xo b{color:var(--ot)}
+.two .xb{background:var(--bud-soft)}.two .xo{background:var(--ot-soft)}
+blockquote{margin:0 0 8px;padding:8px 14px;border-left:3px solid var(--c);background:var(--bg);border-radius:0 6px 6px 0;font-family:var(--display);font-size:.98rem;line-height:1.75}
+blockquote .kan{display:block;letter-spacing:.06em}
+blockquote cite{display:block;font-family:var(--body);font-style:normal;font-size:.76rem;color:var(--muted);margin-top:4px}
+.how{margin:0;padding-left:1.2em;font-size:.88rem;line-height:1.7}
+.how li::marker{color:var(--c)}
+@media (max-width:820px){.road{grid-template-columns:1fr 1fr}.road div+div{border-left:1px solid var(--line)}.card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="fukabori">
+  <h2>7 深く学ぶステップ</h2>
+  <p class="lead">重なりの図の20項目を、1つずつ「知る→読む→考える」の3段で掘り下げます。「知る」は文献のしくみを図で、「読む」は代表的な一節の抜粋と読み方で示します。</p>
+
+  <div class="road">
+    <div class="g-m"><b>重なりから入る</b>共通点は手がかりが多く、両方を同時に読み比べられます</div>
+    <div class="g-b"><b>左の円へ</b>大乗仏教だけの考え方を、苦→縁起→空→菩薩の順にたどります</div>
+    <div class="g-o"><b>右の円へ</b>旧約聖書だけの考え方を、創造→契約→罪→預言の順にたどります</div>
+    <div style="--c:var(--ink)"><b>図に戻る</b>比較表の11観点を、何も見ずに自分の言葉で説明してみます</div>
+  </div>
+  <p class="trn">抜粋について:漢文は鳩摩羅什訳・玄奘訳などの古い漢訳の原文です。日本語の文は、道元の一節を除き、すべてこのページのための試訳で、市販の聖書や現代語訳の文言ではありません。聖書の章節は新共同訳などの区切りに合わせています。</p>
+
+  <div class="grp g-m">
+    <svg viewBox="0 0 64 40" aria-hidden="true"><clipPath id="mv"><circle cx="24" cy="20" r="16"/></clipPath><circle cx="40" cy="20" r="16" clip-path="url(#mv)" fill="var(--both)"/><circle cx="24" cy="20" r="16" fill="none" stroke="var(--muted)"/><circle cx="40" cy="20" r="16" fill="none" stroke="var(--muted)"/></svg>
+    <div><h3>重なり:共通点の6項目</h3><p>同じテーマを両方の原典で読み比べます</p></div>
+  </div>
+  <div class="cards g-m">
+
+    <article class="card"><h4>長い年月で編まれた</h4>
+      <div><span class="lb">知る</span><p>どちらも1人が一度に書いた本ではなく、何世代もの手を経てまとまりました。</p>
+        <div class="dg"><h5 style="color:var(--bud)">仏典ができるまで</h5>
+          <div class="fl g-b"><span>釈迦の説法<small>口頭</small></span><span>結集<small>弟子が暗唱で確認</small></span><span>文字に記す<small>前1世紀ごろ</small></span><span>大乗経典の登場<small>紀元前後〜</small></span><span>漢訳・大蔵経</span></div>
+          <h5 style="color:var(--ot)">旧約聖書ができるまで</h5>
+          <div class="fl g-o"><span>語り伝えの物語・掟・歌</span><span>王国時代の記録</span><span>捕囚期前後の編集</span><span>律法がまとまる<small>前5〜4世紀ごろ</small></span><span>正典の確定<small>紀元1〜2世紀ごろ</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>はじめに、神は天と地を創造した。<cite>創世記1章1節(試訳)</cite></blockquote>
+        <blockquote>主なる神は土の塵で人を形づくり、その鼻に命の息を吹き入れた。<cite>創世記2章7節(試訳)</cite></blockquote>
+        <ul class="how"><li>神の呼び名を比べる。1章は「神」、2章4節後半からは「主なる神」に変わる</li><li>順序を比べる。1章は植物→動物→人、2章は人→木→動物の順</li><li>文体を比べる。1章は「夕べがあり、朝があった」とくり返す整った調子、2章は物語の調子。別々の伝承が並べて残された手がかりとされる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>あとから編集されたことは、聖典の価値を下げるだろうか。</div></article>
+
+    <article class="card"><h4>口伝えから文字へ</h4>
+      <div><span class="lb">知る</span><p>文字になる前、教えは声で運ばれました。本文には覚えやすくする工夫が残っています。</p>
+        <div class="dg"><div class="fl"><span>語る</span><span>覚える</span><span>みんなで唱える</span><span>書きとめる</span></div>
+          <div class="two"><div class="xb"><b>仏典の工夫</b>韻文(偈)でまとめ直す<br>決まり文句のくり返し<br>数でくくる(四諦・八正道・六波羅蜜)</div><div class="xo"><b>旧約の工夫</b>2行1組の言い換え(並行法)<br>頭文字をアルファベット順に並べる詩<br>「主はこう言われる」などの定型</div></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">羯諦羯諦 波羅羯諦 波羅僧羯諦 菩提薩婆訶</span><cite>般若心経の結び(玄奘訳)</cite></blockquote>
+        <blockquote>主はわたしの羊飼い、わたしには欠けるものがない。<br>主はわたしを緑の牧場に伏させ、憩いの水辺へ導く。<cite>詩編23編1〜2節(試訳)</cite></blockquote>
+        <ul class="how"><li>心経の結びは、インドの言葉の音をそのまま漢字に写したもの。意味を訳さず、唱えるために残された</li><li>詩編は2行を1組として読む。2行目は1行目を別の言葉で言い直している</li><li>どちらも一度は声に出して読み、拍を体で確かめる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>くり返しや対句など、覚えやすくする工夫をいくつ見つけられるか。</div></article>
+
+    <article class="card"><h4>殺すな・盗むな・偽るな</h4>
+      <div><span class="lb">知る</span><p>中身は似ていても、文の形が違います。五戒は自分で立てる誓い、十戒は神からの命令です。</p>
+        <div class="dg"><div class="two"><div class="xb"><b>五戒の組み立て</b>5つすべてが自分の行いについて<br>神に対する戒めはない<br><small>形は「〜から離れることを学び、守ります」</small></div><div class="xo"><b>十戒の組み立て</b>前置き:奴隷の家から救い出した<br>前半:神に対する戒め<br>後半:人に対する戒め<br><small>形は「〜してはならない」</small></div></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>だれもが暴力におびえ、だれもが死を恐れる。わが身に置きかえて、殺してはならず、殺させてもならない。<cite>法句経(ダンマパダ)129番(パーリ語からの試訳)</cite></blockquote>
+        <blockquote>わたしは主、あなたの神。あなたをエジプトの地、奴隷の家から導き出した者である。……殺してはならない。<cite>出エジプト記20章2節、13節(試訳)</cite></blockquote>
+        <ul class="how"><li>法句経は理由に注目する。根拠は命令ではなく「自分も同じだから」という共感</li><li>十戒は命令より先に2節の前置きを読む。救いが先、戒めはその応答という順になっている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>「苦しみを生むから」と「神が命じたから」。守る理由の違いは何を変えるか。</div></article>
+
+    <article class="card"><h4>弱い立場の人をいたわる</h4>
+      <div><span class="lb">知る</span><p>大乗は心の向け方と実践として、旧約は暮らしの制度として、いたわりを形にします。</p>
+        <div class="dg"><div class="two"><div class="xb"><b>大乗:布施で向き合う</b>相手:すべての生きもの<br>方法:物を施す、教えを施す、恐れを除く<br><small>理由:自分と他者は切り離せない</small></div><div class="xo"><b>旧約:制度で守る</b>相手:寄留者・孤児・寡婦・貧しい人<br>方法:落ち穂を残す、賃金はその日に払う<br><small>理由:あなたたちも寄留者だった</small></div></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">念彼観音力</span>かの観音の力を念じれば<cite>法華経 観世音菩薩普門品(鳩摩羅什訳)と試訳</cite></blockquote>
+        <blockquote>畑の隅まで刈り尽くしてはならない。落ち穂を拾い集めてはならない。貧しい人と寄留者のために残しておきなさい。<cite>レビ記19章9〜10節(試訳・抄)</cite></blockquote>
+        <ul class="how"><li>普門品は同じ句が何度もくり返される。観音が相手に合わせて姿を変える場面にも注目する</li><li>レビ記は農作業の細かい規則として書かれている。善意まかせにせず、取り分を初めから決めている点を読む</li><li>レビ記19章は「わたしは主である」という結びが何度も出る。数えながら読む</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>助けることは与える側の修行か、受ける側の権利か。</div></article>
+
+    <article class="card"><h4>物語とたとえで語る</h4>
+      <div><span class="lb">知る</span><p>たとえ話は、登場するものが何を指すかを対応表にすると読みやすくなります。</p>
+        <div class="dg"><div class="two"><div class="xb"><b>三車火宅(法華経)</b>燃える家=迷いの世界<br>遊びに夢中の子=わたしたち<br>父=仏<br>3種の車=3つの教え<br>外で与える大きな車=1つの教え</div><div class="xo"><b>ナタンのたとえ</b>金持ち=ダビデ王<br>貧しい人=部下ウリヤ<br>1匹だけの小羊=その妻<br>小羊を奪う=王の罪</div></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">三界無安 猶如火宅</span>この世界に安らぎはなく、燃えさかる家のようだ。<cite>法華経 譬喩品(鳩摩羅什訳)と試訳</cite></blockquote>
+        <blockquote>その男はあなただ。<cite>サムエル記下12章7節(試訳)</cite></blockquote>
+        <ul class="how"><li>三車火宅は、話のあとに続く「父はうそをついたのか」という問答まで読む。相手に合わせた導き(方便)の考えがここで語られる</li><li>ナタンの話は、王が他人事として怒る場面まで読んでから7節に進む。聞き手が自分で判決を下してしまう仕掛けになっている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>なぜ理屈ではなく物語で伝えるのか。聞き手に何が起きるか。</div></article>
+
+    <article class="card"><h4>苦しみの意味を問う</h4>
+      <div><span class="lb">知る</span><p>キサーゴータミーの話は体験で、ヨブ記は議論で、苦しみに向き合います。</p>
+        <div class="dg"><h5 style="color:var(--bud)">キサーゴータミーの話</h5>
+          <div class="fl g-b"><span>幼い子を亡くす</span><span>薬を求めて釈迦へ</span><span>死者を出していない家の芥子の実を探す</span><span>1軒も見つからない</span><span>死はだれにも訪れると気づく</span></div>
+          <h5 style="color:var(--ot)">ヨブ記の組み立て</h5>
+          <div class="fl g-o"><span>序<small>1〜2章 災い</small></span><span>友人との論争<small>3〜31章 詩</small></span><span>エリフの弁論<small>32〜37章</small></span><span>神の応答<small>38〜41章</small></span><span>結び<small>42章</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>わたしが地の基を据えたとき、あなたはどこにいたのか。<cite>ヨブ記38章4節(試訳)</cite></blockquote>
+        <ul class="how"><li>キサーゴータミーの話は経典の注釈に伝わる説話で、上の図の流れを追って読む。釈迦は説明をせず、歩いて確かめさせる</li><li>ヨブ記は序の部分で、読者に「ヨブは正しい人」と先に知らせる。友人たちの「苦しむのは罪の報いだ」という説を疑いながら読む構造になっている</li><li>38章の神は理由を説明せず、問いで返す。答えがないこと自体をどう読むかが要点</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>「なぜ私が」という問いに、2つの伝統はそれぞれどう応えているか。</div></article>
+  </div>
+
+  <div class="grp g-b">
+    <svg viewBox="0 0 64 40" aria-hidden="true"><circle cx="24" cy="20" r="16" fill="var(--bud)"/><circle cx="40" cy="20" r="16" fill="var(--bg)" stroke="var(--muted)"/><circle cx="24" cy="20" r="16" fill="none" stroke="var(--muted)"/></svg>
+    <div><h3>左の円:大乗仏教の7項目</h3><p>上から順に読むと、考え方が積み上がります</p></div>
+  </div>
+  <div class="cards g-b">
+
+    <article class="card"><h4>問題は「苦」と無明</h4>
+      <div><span class="lb">知る</span><p>仏教の出発点は四諦です。医者の診察の順番と同じ形をしています。</p>
+        <div class="dg"><div class="fl"><span>苦諦<small>症状:思いどおりにならない</small></span><span>集諦<small>原因:執着と無明</small></span><span>滅諦<small>回復:苦はやむ</small></span><span>道諦<small>処方:八正道</small></span></div>
+          <div><b>八正道</b> 正見・正思惟・正語・正業・正命・正精進・正念・正定</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>生まれることは苦、老いることは苦、病むことは苦、死ぬことは苦である。……求めて得られないことも苦である。<cite>初転法輪の教え(パーリ語経典からの試訳・抄)</cite></blockquote>
+        <ul class="how"><li>ここだけ読むと暗い教えに見える。必ず原因、回復、処方まで4つ続けて読む</li><li>「苦」の元の語ドゥッカは、痛みより広く「思いどおりにならないこと」を指す</li><li>大乗以前からの教えで、大乗仏教もこれを土台にしている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>今週「思いどおりにならなかったこと」を3つ挙げ、原因を自分の側に探してみる。</div></article>
+
+    <article class="card"><h4>輪廻と縁起の世界観</h4>
+      <div><span class="lb">知る</span><p>苦しみが生じる流れを12の輪で示したものが十二縁起です。最後はまた最初に戻ります。</p>
+        <div class="dg"><div class="fl"><span>無明</span><span>行</span><span>識</span><span>名色</span><span>六処</span><span>触</span><span>受</span><span>愛</span><span>取</span><span>有</span><span>生</span><span>老死<small>ふたたび無明へ</small></span></div>
+          <div><b>六道</b> 天・人・修羅・畜生・餓鬼・地獄をめぐるのが輪廻</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>これがあるとき、あれがある。これが生じるから、あれが生じる。これがないとき、あれがない。これが滅するから、あれが滅する。<cite>縁起の定型句(パーリ語経典からの試訳)</cite></blockquote>
+        <blockquote><span class="kan">衆因縁生法 我説即是無 亦為是仮名 亦是中道義</span>縁によって生じるものを、空と説く。それは仮の名づけであり、中道でもある。<cite>龍樹『中論』24章18偈(鳩摩羅什訳)と試訳</cite></blockquote>
+        <ul class="how"><li>定型句は前半が「生じる向き」、後半が「滅する向き」。鎖はほどくこともできる、と読む</li><li>中論の偈は、縁起・空・仮の名・中道の4つを同じものとして結んでいる。大乗の「空」は縁起の言い換えだとわかる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>今日の出来事を1つ選び、それを成り立たせた原因と条件を書き出す。</div></article>
+
+    <article class="card"><h4>創造神を立てない</h4>
+      <div><span class="lb">知る</span><p>仏教は「世界の始まり」の問いに答えない立場をとります。それを示すのが毒矢のたとえです。</p>
+        <div class="dg"><div class="fl"><span>毒矢で射られる</span><span>「射た者の名や弓の材がわかるまで抜くな」と言う</span><span>調べる間に命を落とす</span></div>
+          <div class="two"><div><b>矢</b>いまある苦しみ</div><div><b>調べたがる問い</b>世界は永遠か、果てはあるか、死後はどうなるか</div></div>
+          <div><small>仏教にも神々(天)は登場するが、六道の中にいて寿命があり、世界を創ってはいない</small></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>わたしが説かなかったことは、説かなかったこととして受けとりなさい。説いたことは、説いたこととして受けとりなさい。<cite>毒矢のたとえの経(パーリ中部63経からの試訳)</cite></blockquote>
+        <ul class="how"><li>釈迦は「創造主はいない」と断定していない。答えないことを選んでいる点を読む</li><li>何を説き、何を説かないかの基準は「苦しみの解決に役立つか」。創世記1章と正反対の出発点になる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>創造主を立てないとき、善悪の基準はどこに置かれるか。</div></article>
+
+    <article class="card"><h4>めざすのは悟り</h4>
+      <div><span class="lb">知る</span><p>法華経は、それまで3つに分かれていた道が、じつは1つだと説きます。</p>
+        <div class="dg"><div class="two"><div><b>3つの乗り物</b>声聞:教えを聞いて悟る<br>縁覚:ひとりで悟る<br>菩薩:人を救いつつ悟る</div><div><b>1つの乗り物</b>どの道も仏になる道に合流する<br><small>だれもが仏になれる</small></div></div>
+          <div><b>法華経28章の組み立て</b> 前半は「教えは1つ」、後半は「仏の命は永遠」が主題</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">唯有一乗法 無二亦無三</span>ただ1つの乗り物の教えがあるだけで、2つも3つもない。<cite>法華経 方便品(鳩摩羅什訳)と試訳</cite></blockquote>
+        <ul class="how"><li>この句の前に、弟子が3度願い出てやっと仏が語り始める場面と、5000人が席を立つ場面がある。新しい教えへの抵抗が物語に組み込まれている</li><li>章の名の「方便」は、うそではなく、相手に合わせた導き方のこと</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>悟りは到達点だろうか、それとも歩き方だろうか。</div></article>
+
+    <article class="card"><h4>菩薩・空・慈悲</h4>
+      <div><span class="lb">知る</span><p>般若心経は約260字の短い経典です。5つの場面に分けると流れが見えます。</p>
+        <div class="dg"><div class="fl"><span>菩薩が見抜く<small>すべては空</small></span><span>空を説明する<small>色即是空</small></span><span>「無」の連続<small>教えの用語も手放す</small></span><span>恐れが消える</span><span>結びの真言</span></div>
+          <div><b>六波羅蜜</b> 布施・持戒・忍辱・精進・禅定・智慧</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">色不異空 空不異色 色即是空 空即是色</span>形あるものは空と異ならず、空は形あるものと異ならない。形あるものはそのまま空であり、空はそのまま形あるものである。<cite>般若心経(玄奘訳)と試訳</cite></blockquote>
+        <ul class="how"><li>「色」は色彩ではなく、形あるもの、体のこと</li><li>「空」は「何もない」ではなく、「それだけで成り立つ実体がない」という意味</li><li>後半の「空即是色」を落とさない。否定で終わらず、目の前の世界に戻ってくる</li><li>語り手は観音菩薩、聞き手は弟子の舎利子。菩薩が教える側に立っている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>「実体がない」という見方が、なぜ他者へのやさしさにつながるのか。</div></article>
+
+    <article class="card"><h4>経典は増えつづけた</h4>
+      <div><span class="lb">知る</span><p>仏典は3つの蔵に分けられ、経の中に大乗経典の系統が加わっていきました。</p>
+        <div class="dg"><div class="two"><div><b>三蔵</b>経:教え<br>律:僧団の規則<br>論:解説</div><div><b>大乗経典の主な系統</b>般若経/法華経/華厳経/浄土経典/維摩経</div></div>
+          <h5>経典の書き出しの型</h5>
+          <div class="fl"><span>如是我聞<small>聞いた証言</small></span><span>一時<small>とき</small></span><span>仏<small>語り手</small></span><span>在…<small>場所</small></span><span>与…倶<small>聴衆</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">如是我聞 一時仏在舎衛国 祇樹給孤独園 与大比丘衆 千二百五十人倶</span><cite>阿弥陀経の冒頭(鳩摩羅什訳)</cite></blockquote>
+        <blockquote><span class="kan">如是我聞 一時仏住王舎城 耆闍崛山中 与大比丘衆 万二千人倶</span><cite>法華経 序品の冒頭(鳩摩羅什訳)</cite></blockquote>
+        <ul class="how"><li>2つを上の型に当てはめる。だれが聞き、いつ、どこで、だれといたか</li><li>「我聞」は「わたしは聞いた」。書き手は作者ではなく伝え手として名乗っている</li><li>聴衆が1250人から1万2000人に増える。聴衆の規模で経典の世界の大きさを表している</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>あとから作られた経典を、なぜ「仏の言葉」として受け取れたのか。</div></article>
+
+    <article class="card"><h4>民族を問わず広がる</h4>
+      <div><span class="lb">知る</span><p>大乗仏教は翻訳によって広がりました。訳すたびに、その土地の言葉で考え直されています。</p>
+        <div class="dg"><div class="fl"><span>インドの言葉<small>サンスクリット語など</small></span><span>漢訳<small>鳩摩羅什 5世紀/玄奘 7世紀</small></span><span>日本<small>漢文のまま読み、のちに和文でも書く</small></span></div>
+          <div><b>日本の祖師と実践</b> 法然・親鸞:念仏/道元:坐禅/日蓮:題目</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote><span class="kan">観世音菩薩 / 観自在菩薩</span><cite>同じ菩薩名の2つの訳。前が鳩摩羅什、後が玄奘</cite></blockquote>
+        <blockquote>仏道をならふといふは、自己をならふなり。自己をならふといふは、自己をわするるなり。<cite>道元『正法眼蔵』現成公案(13世紀の原文)</cite></blockquote>
+        <ul class="how"><li>訳語の違いは解釈の違い。「世の音を観る」と「自在に観る」では菩薩の印象が変わる</li><li>道元は漢文ではなく和文で書いた。「学ぶ」が「忘れる」に行き着く逆説を、空の考えと結びつけて読む</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>翻訳されるたびに、教えの何が変わり、何が残ったか。</div></article>
+  </div>
+
+  <div class="grp g-o">
+    <svg viewBox="0 0 64 40" aria-hidden="true"><circle cx="40" cy="20" r="16" fill="var(--ot)"/><circle cx="24" cy="20" r="16" fill="var(--bg)" stroke="var(--muted)"/><circle cx="40" cy="20" r="16" fill="none" stroke="var(--muted)"/></svg>
+    <div><h3>右の円:旧約聖書の7項目</h3><p>物語の流れに沿って進みます</p></div>
+  </div>
+  <div class="cards g-o">
+
+    <article class="card"><h4>唯一の神が世界を創造</h4>
+      <div><span class="lb">知る</span><p>創世記1章の7日間は、前半3日で「場所」を作り、後半3日でそこを「満たす」対応になっています。</p>
+        <div class="dg"><div class="two"><div><b>場所を作る</b>1日目:光と闇<br>2日目:空と海<br>3日目:陸と植物</div><div><b>そこを満たす</b>4日目:太陽・月・星<br>5日目:鳥と魚<br>6日目:動物と人</div></div>
+          <div><b>7日目</b> 神は休む。安息日の由来</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>神は言った。「光あれ。」すると光があった。<cite>創世記1章3節(試訳)</cite></blockquote>
+        <blockquote>聞け、イスラエルよ。わたしたちの神、主は唯一の主である。<cite>申命記6章4節(試訳)</cite></blockquote>
+        <ul class="how"><li>1章は「神は言った→そうなった→良しとした→夕べがあり朝があった」という型のくり返し。型を数えながら読む</li><li>理科の説明としてではなく、「世界は秩序があり、良いものだ」という宣言として読む</li><li>申命記の一節は、ユダヤ教で毎日唱えられる信仰告白(シェマー)の冒頭</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>世界を「良い」と見る創造物語は、自然や仕事の見方をどう形づくるか。</div></article>
+
+    <article class="card"><h4>神との契約に生きる</h4>
+      <div><span class="lb">知る</span><p>契約は一度きりではなく、相手を変えながら段階的に結ばれます。</p>
+        <div class="dg"><div class="fl"><span>ノア<small>全生物と/しるしは虹/創世記9章</small></span><span>アブラハム<small>子孫と土地/しるしは割礼/創世記12〜17章</small></span><span>シナイ<small>民全体と/律法/出エジプト記19〜24章</small></span><span>ダビデ<small>王家と/王座の約束/サムエル記下7章</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>あなたは生まれ故郷、父の家を離れて、わたしが示す地へ行きなさい。……地上のすべての氏族は、あなたによって祝福に入る。<cite>創世記12章1〜3節(試訳・抄)</cite></blockquote>
+        <ul class="how"><li>「行きなさい」という命令と、「祝福する」という約束が組になっている</li><li>行き先は示されないまま出発する。契約は先に信頼を求める形で始まる</li><li>祝福は一族で終わらず「すべての氏族」に向かう。最後の項目「イスラエルの民が軸」とつなげて読む</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>「契約」は、日本語の「約束」や「ご縁」とどこが違うか。</div></article>
+
+    <article class="card"><h4>問題は「罪」と契約違反</h4>
+      <div><span class="lb">知る</span><p>創世記3章は、関係がこわれていく過程を順に描きます。預言書にも決まった流れがあります。</p>
+        <div class="dg"><h5>創世記3章の流れ</h5>
+          <div class="fl"><span>禁じられた木</span><span>蛇の誘い</span><span>食べる</span><span>隠れる</span><span>神の問い</span><span>責任の押しつけ合い</span><span>園を出る</span></div>
+          <h5>預言書によくある流れ</h5>
+          <div class="fl"><span>告発</span><span>裁きの予告</span><span>立ち返りの呼びかけ</span><span>回復の約束</span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>主なる神は人に呼びかけて言った。「あなたはどこにいるのか。」<cite>創世記3章9節(試訳)</cite></blockquote>
+        <blockquote>公正を水のように、正義を尽きない川のように流れさせよ。<cite>アモス書5章24節(試訳)</cite></blockquote>
+        <ul class="how"><li>3章には「罪」という語そのものは出てこない。初めて出るのは4章7節。まず物語として読む</li><li>神の最初の言葉は叱責ではなく問い。関係を取り戻そうとする呼びかけとして読める</li><li>アモス書は直前の21〜23節から読む。祭りや献げ物より正義が求められている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>仏教の「苦」と旧約の「罪」。問題の置き場所はどう違うか。</div></article>
+
+    <article class="card"><h4>始まりのある直線の歴史</h4>
+      <div><span class="lb">知る</span><p>旧約聖書は、書物の並びがそのまま1本の歴史の筋になっています。</p>
+        <div class="dg"><div class="fl"><span>創造と族長<small>創世記</small></span><span>出エジプト<small>出エジプト記〜申命記</small></span><span>土地に入る<small>ヨシュア記・士師記</small></span><span>王国<small>サムエル記・列王記</small></span><span>捕囚<small>列王記下の結び・哀歌</small></span><span>帰還<small>エズラ記・ネヘミヤ記</small></span><span>終わりの日の希望<small>イザヤ書ほか</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>わたしは、エジプトにいるわたしの民の苦しみを確かに見、その叫びを聞いた。<cite>出エジプト記3章7節(試訳・抄)</cite></blockquote>
+        <blockquote>彼らは剣を打ち直して鋤とし、槍を打ち直して鎌とする。国は国に向かって剣を上げず、もはや戦いを学ばない。<cite>イザヤ書2章4節(試訳)</cite></blockquote>
+        <ul class="how"><li>出エジプトは、後の書物で何度も思い出される基準点。十戒の前置きにも出てくる</li><li>イザヤ書2章は「終わりの日に」で始まる。未来の完成から現在を照らす読み方をする</li><li>大乗仏教の輪廻(円)と比べ、時間が1方向に進む感覚をつかむ</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>歴史に向かう先があると考えると、「いま」の意味はどう変わるか。</div></article>
+
+    <article class="card"><h4>律法・預言者・メシア</h4>
+      <div><span class="lb">知る</span><p>ユダヤ教では聖書を3つの棚に分けます。3つの頭文字を合わせた呼び名が「タナハ」です。</p>
+        <div class="dg"><div><b>律法(トーラー)</b> 創世記・出エジプト記・レビ記・民数記・申命記</div>
+          <div><b>預言者(ネビイーム)</b> ヨシュア記〜列王記と、イザヤ書・エレミヤ書・エゼキエル書・十二小預言書</div>
+          <div><b>諸書(ケトゥビーム)</b> 詩編・箴言・ヨブ記・ルツ記・コヘレトの言葉・ダニエル書ほか</div>
+          <div><small>キリスト教の旧約は並べ方が異なり、預言書が最後に置かれる</small></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>主があなたに求めているのは、正義を行い、慈しみを愛し、へりくだってあなたの神と共に歩むことである。<cite>ミカ書6章8節(試訳・抄)</cite></blockquote>
+        <blockquote>エッサイの切り株から、1つの芽が萌え出る。<cite>イザヤ書11章1節(試訳・抄)</cite></blockquote>
+        <ul class="how"><li>ミカ書は6〜7節の「何を献げればよいのか」という問いへの答えとして読む</li><li>エッサイはダビデ王の父。「切り株」は倒れた王朝を指し、そこからの再出発が語られる</li><li>この箇所の「芽」をだれと読むかで、ユダヤ教とキリスト教の理解が分かれる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>預言者たちは、王や権力者に向かって何を語ったか。</div></article>
+
+    <article class="card"><h4>正典の範囲が定まる</h4>
+      <div><span class="lb">知る</span><p>同じ旧約でも、伝統によって本棚の数え方と並べ方が違います。</p>
+        <div class="dg"><div><b>ユダヤ教 24書</b> 律法5・預言者8・諸書11。上下巻や十二小預言書をまとめて数える</div>
+          <div><b>プロテスタント 39巻</b> 中身は同じ。分けて数え、順序を並べかえる</div>
+          <div><b>カトリック 46巻</b> ギリシア語訳で伝わった7書(トビト記、シラ書など)が加わる</div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>……その者は上って行くがよい。<cite>歴代誌下36章23節の結び(試訳)。ユダヤ教の聖書の最後</cite></blockquote>
+        <blockquote>見よ、大いなる恐るべき主の日が来る前に、わたしは預言者エリヤをあなたたちに遣わす。<cite>マラキ書3章23節(試訳)。キリスト教の旧約の最後の部分</cite></blockquote>
+        <ul class="how"><li>手元の聖書の目次で、最後の書が何かを確かめる</li><li>ユダヤ教の並びは「故郷へ帰れ」という呼びかけで終わる。キリスト教の並びは「これから来る者」の予告で終わり、新約聖書へつながる</li><li>同じ本でも、並べ方で全体の物語の終わり方が変わる</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>「ここまでが聖典」と線を引くことの、良い点と困る点。</div></article>
+
+    <article class="card"><h4>イスラエルの民が軸</h4>
+      <div><span class="lb">知る</span><p>1つの民の物語の中に、外の人が大事な役を担う短い書が置かれています。</p>
+        <div class="dg"><h5>ルツ記の結びの系図</h5>
+          <div class="fl"><span>モアブ人ルツとボアズ</span><span>オベド</span><span>エッサイ</span><span>ダビデ王</span></div>
+          <h5>ヨナ書4章の流れ</h5>
+          <div class="fl"><span>1章<small>命令から逃げる</small></span><span>2章<small>魚の中で祈る</small></span><span>3章<small>敵の都が悔い改める</small></span><span>4章<small>ヨナの怒りと神の問い</small></span></div></div></div>
+      <div><span class="lb">読む</span>
+        <blockquote>あなたの民はわたしの民、あなたの神はわたしの神。<cite>ルツ記1章16節(試訳・抄)</cite></blockquote>
+        <blockquote>どうしてわたしが、この大いなる都ニネベを惜しまずにいられるだろうか。<cite>ヨナ書4章11節(試訳・抄)</cite></blockquote>
+        <ul class="how"><li>ルツ記は最後の系図まで読む。外国人の女性が、理想の王ダビデの曽祖母になる</li><li>ニネベは敵国アッシリアの都。その人々を神が惜しむ、という話として読む</li><li>ヨナ書は疑問文で終わり、答えが書かれていない。問いは読者に返されている</li></ul></div>
+      <div class="t"><span class="lb">考える</span><br>ある1つの民の物語が、なぜ世界中で読まれるようになったのか。</div></article>
+  </div>
+  <p class="cap">1項目の目安は30分から1時間です。抜粋の前後は、現代語訳や解説つきの版で読むと理解が進みます。</p>
+
+  <footer>このページは入門用に内容を単純化しています。大乗仏教は宗派によって、旧約聖書はユダヤ教とキリスト教各派によって、解釈が大きく異なります。</footer>
+</section>
+
+</main>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  var rows=document.querySelectorAll('#cmp tbody tr');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      rows.forEach(function(r){r.hidden=!(f==='all'||r.getAttribute('data-r')===f);});
+    });
+  });
+})();
+</script>
+</body>
+</html>
